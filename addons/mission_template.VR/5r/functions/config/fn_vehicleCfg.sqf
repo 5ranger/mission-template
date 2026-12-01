@@ -721,6 +721,7 @@ x5r_config_suppliesArray =
       [_this, true, [0,2.5,1], 0, true, true] call ace_dragging_fnc_setCarryable; 
     },[],4], 
     ["B_Slingload_01_Cargo_F",["Large Infantry Resupply Container","@resupply",""],{
+      _this setVariable ["ace_cargo_customname", "Large Infantry Resupply Crate", true];
       ["resupplycrate",_this,true] call x5r_logistics_fnc_initCargo;
       ["resupplycrate",_this,false] call x5r_logistics_fnc_initCargo;
       ["resupplycrate",_this,false] call x5r_logistics_fnc_initCargo;

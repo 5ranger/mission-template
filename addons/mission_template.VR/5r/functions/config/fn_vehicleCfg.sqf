@@ -32,8 +32,12 @@ x5r_config_airArray =
         _this remoteExec ["DAPS_fnc_Nemesis",2];
         [_this, 50] call ace_cargo_fnc_setSpace;
       },[],1],
-      ["TF373_SOAR_MH47G_EasyActions",["","","Seats:2+8+32, ACE-C:4"],{
-        [_this,	["TF373_MH47G_Clean_No_Callsign",1], 	["HideTailCode",0,"HideFrontLeftSki",1,"HideFrontRightSki",1,"HideBackLeftSki",1,"HideBackRightSki",1,"HideFlag",1,"HideM134Belt_2",0,"HideM134Belt_1",0,"HideSlingHatch",0,"HideM134_L",0,"HideM134_R",0,"HideProbe",1,"HideCargoSeats",0,"crew_door_right",0,"crew_door_bar_rotate",0]] call BIS_fnc_initVehicle;
+      ["TF373_RAF_HC5",["","","Seats:2+8+32, ACE-C:4"],{
+        ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
+        _this remoteExec ["DAPS_fnc_Nemesis",2];
+        [_this, 4] call ace_cargo_fnc_setSpace;
+      },[],1], 
+      ["TF373_RAF_HC5_EasyActions",["","","Seats:2+8+32, ACE-C:4"],{
         ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
         _this remoteExec ["DAPS_fnc_Nemesis",2];
         [_this, 4] call ace_cargo_fnc_setSpace;

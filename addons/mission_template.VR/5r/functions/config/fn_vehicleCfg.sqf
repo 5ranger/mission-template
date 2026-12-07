@@ -2,6 +2,44 @@ x5r_config_airArray =
 ["#Air",[
   ["#Rotary",[ 
     ["#Transport",[ 
+      ["#Chinook HC5",[
+        ["TF373_RAF_HC5",["","","Seats:2+5+32, ACE-C:4"],{
+          ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
+          _this remoteExec ["DAPS_fnc_Nemesis",2];
+          [_this, 4] call ace_cargo_fnc_setSpace;
+        },[],1], 
+        ["TF373_RAF_HC5_EasyActions",["","","Seats:2+4+32, ACE-C:4"],{
+          ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
+          _this remoteExec ["DAPS_fnc_Nemesis",2];
+          [_this, 4] call ace_cargo_fnc_setSpace;
+        },[],1], 
+        ["TF373_RAF_HC5",["[TF343] Chinook HC5 w/ gunners","","Seats:2+2+35, ACE-C:4"],{
+          [_this,	["TF373_RAF_HC5_Clean_No_Callsign",1], ["HideTailCode",0,"HideFrontLeftSki",1,"HideFrontRightSki",1,"HideBackLeftSki",1,"HideBackRightSki",1,"HideFlag",0,"HideRampGun",0,"HideM134Belt_2",0,"HideSlingHatch",0,"HideM134_R",0,"HideCargoSeats",0,"crew_door_right",0,"swing_arm_rotate",0,"crew_door_bar_rotate",0]] call BIS_fnc_initVehicle;
+          ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
+          _this remoteExec ["DAPS_fnc_Nemesis",2];
+          [_this, 4] call ace_cargo_fnc_setSpace;
+          {
+            private _crew = (group player) createUnit ["B_helicrew_F", position _this, [], 0, "NONE"];
+            _crew setUnitLoadout (x5r_config_loadoutMap get "loadoutHeliCrew");
+            _crew setSkill 1; 
+            _crew moveInTurret [_this, _x];
+            _crew setVariable ["sss_requester", player, true];
+          } forEach [[5],[6]];
+        },[],1], 
+        ["TF373_RAF_HC5_EasyActions",["[TF343] Chinook HC5 EasyActions w/ gunners","","Seats:2+2+35, ACE-C:4"],{
+          [_this,	["TF373_RAF_HC5_Clean_No_Callsign",1], ["HideTailCode",0,"HideFrontLeftSki",1,"HideFrontRightSki",1,"HideBackLeftSki",1,"HideBackRightSki",1,"HideFlag",0,"HideRampGun",0,"HideM134Belt_2",0,"HideSlingHatch",0,"HideM134_R",0,"HideCargoSeats",0,"crew_door_right",0,"swing_arm_rotate",0,"crew_door_bar_rotate",0]] call BIS_fnc_initVehicle;
+          ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
+          _this remoteExec ["DAPS_fnc_Nemesis",2];
+          [_this, 4] call ace_cargo_fnc_setSpace;
+          {
+            private _crew = (group player) createUnit ["B_helicrew_F", position _this, [], 0, "NONE"];
+            _crew setUnitLoadout (x5r_config_loadoutMap get "loadoutHeliCrew");
+            _crew setSkill 1; 
+            _crew moveInTurret [_this, _x];
+            _crew setVariable ["sss_requester", player, true];
+          } forEach [[5],[6]];
+        },[],1] 
+      ]],
       ["RHS_MELB_MH6M",["","","Seats:2+7, ACE-C:2"],{
         [_this, 2] call ace_cargo_fnc_setSpace;
         ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
@@ -31,17 +69,7 @@ x5r_config_airArray =
         ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
         _this remoteExec ["DAPS_fnc_Nemesis",2];
         [_this, 50] call ace_cargo_fnc_setSpace;
-      },[],1],
-      ["TF373_RAF_HC5",["","","Seats:2+8+32, ACE-C:4"],{
-        ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
-        _this remoteExec ["DAPS_fnc_Nemesis",2];
-        [_this, 4] call ace_cargo_fnc_setSpace;
-      },[],1], 
-      ["TF373_RAF_HC5_EasyActions",["","","Seats:2+8+32, ACE-C:4"],{
-        ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
-        _this remoteExec ["DAPS_fnc_Nemesis",2];
-        [_this, 4] call ace_cargo_fnc_setSpace;
-      },[],1] 
+      },[],1]
     ]], 
     ["#Attack",[ 
       ["RHS_MELB_AH6M",["","","Seats:2+1, ACE-C:2"],{

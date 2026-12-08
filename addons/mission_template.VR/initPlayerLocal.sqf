@@ -29,6 +29,7 @@ if (hasInterface) then {
     ]] call x5r_logistics_fnc_createEmptyVehicleActions;
     call x5r_logistics_fnc_addRadioRelayActions; // Create Relay Container actions
     ["ace_arsenal_displayClosed", x5r_common_fnc_fixSlingHelmetExploit] call CBA_fnc_addEventHandler;
+    call x5r_common_fnc_disableVoice; // Disable use of player voices
     enableEngineArtillery false; // Disable Artillery Computer
     call x5r_common_fnc_movePlayerToSpawn; // Move player to spawn location when connected
     call x5r_common_fnc_createSpawnMarkerLocal;

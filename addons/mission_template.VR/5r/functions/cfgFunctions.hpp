@@ -21,6 +21,7 @@ class x5r_common
 		class attachRespawnActions {};
 		class createJ9Suite {};
 		class createSpawnMarkerLocal {};
+		class disableVoice {};
 		class fixSlingHelmetExploit {};
 		class movePlayerToSpawn {};
 		class pontoonBridgeAttachActions {};

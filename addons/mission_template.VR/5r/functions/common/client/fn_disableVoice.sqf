@@ -13,6 +13,6 @@
 // Set voice to "ACE_NoVoice" after arsenal is closed to catch voices already in loadouts
 ["ace_arsenal_displayClosed", {
     [{
-        [player, "ACE_NoVoice"] remoteExec ["setSpeaker", 0, "TAG_voice_" + netId player];
+        [player, "ACE_NoVoice"] remoteExec ["setSpeaker", 0, player];
     }] call CBA_fnc_execNextFrame;
 }] call CBA_fnc_addEventHandler;

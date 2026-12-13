@@ -94,13 +94,7 @@ x5r_config_airArray =
       ["RHS_AH64D",["RHS Apache AH-64","","Seats:2"],{
         ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
         _this remoteExec ["DAPS_fnc_Nemesis",2];
-      },[],1],
-      ["fza_ah64d_b2e",["AH-64D Apache Longbow","",""],{
-        [_this, ["UK_AAC_weathered",1], ["fcr_enable",1,"magazine_set_1200",0,"pdoor",1,"gdoor",1]] call BIS_fnc_initVehicle;
-        ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
-        [_this, 0] call ace_cargo_fnc_setSpace;
-        _this remoteExec ["DAPS_fnc_Nemesis",2];
-      },[],1] 
+      },[],1]
     ]] 
   ]], 
   ["#Fixed-wing",[ 
@@ -118,14 +112,6 @@ x5r_config_airArray =
       ["B_A400M_F",["","","Seats:3+54, ACE-C:75"],{ 
         _this remoteExec ["DAPS_fnc_Nemesis",2];
         [_this, 75] call ace_cargo_fnc_setSpace; 
-        ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
-      },[],1]
-    ]],
-    ["#Attack",[ 
-      ["JS_JC_FA18E",["","","Seats:1, ACE-C:0"],{ 
-        ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
-      },[],1],
-      ["JS_JC_FA18F",["","","Seats:2, ACE-C:0"],{ 
         ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
       },[],1]
     ]]

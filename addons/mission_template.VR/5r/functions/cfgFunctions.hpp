@@ -44,12 +44,16 @@ class x5r_common
 	class server 
 	{
 		file = "5r\functions\common\server";
+		class addRespawn {};
 		class attachMarkerServer {};
 		class dynamicSimulation {};
 		class freezeLayer {};
-		class addRespawn {};
-		class removeRespawn {};
 		class pontoonBridgeCreateObject {};		
+		class removeRespawn {};
+		class scrambleScoreboardLoop 
+		{
+			postInit = 1;
+		};
 	};
 };
 class x5r_logistics

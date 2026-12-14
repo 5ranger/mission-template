@@ -13,7 +13,7 @@ if (!isServer) exitWith {};
 x5r_scrambleScoreboardQueue = [];
 
 [{
-    if (missionNamespace getVariable ["x5r_config_scrambleScoreboard", false, false]) exitWith {};
+    if !(missionNamespace getVariable ["x5r_config_scrambleScoreboard", false]) exitWith {};
 
     if (x5r_scrambleScoreboardQueue isEqualTo []) then {
         x5r_scrambleScoreboardQueue = allPlayers - entities "HeadlessClient_F";

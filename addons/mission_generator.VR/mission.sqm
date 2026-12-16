@@ -12,14 +12,14 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=71;
+		nextID=72;
 	};
 	class Camera
 	{
-		pos[]={4349.644,13.284266,6614.7803};
-		dir[]={0.0029101348,-0.53973234,0.84183168};
-		up[]={0.0018657941,0.84183663,0.53972912};
-		aside[]={0.99999404,-1.1641532e-10,-0.0034568873};
+		pos[]={4342.7358,12.412107,6649.9546};
+		dir[]={0.016912881,-0.29612866,-0.95502609};
+		up[]={0.0052440776,0.95514476,-0.29609802};
+		aside[]={-0.99986959,-2.728093e-07,-0.01770648};
 	};
 };
 binarizationWanted=0;
@@ -1740,7 +1740,7 @@ class Mission
 										singleType="ARRAY";
 										class value
 										{
-											items=516;
+											items=512;
 											class Item0
 											{
 												class data
@@ -2594,7 +2594,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_U_CrewmanCoveralls_RTR";
+													value="ACE_Vector";
 												};
 											};
 											class Item107
@@ -2602,7 +2602,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_G_Tactical_Clear";
+													value="rhsusf_hgu56p_green";
 												};
 											};
 											class Item108
@@ -2610,7 +2610,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_Vector";
+													value="rhs_mag_m713_Red";
 												};
 											};
 											class Item109
@@ -2618,7 +2618,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_hgu56p_green";
+													value="UK3CB_G_Ballistic_Black_Gloves_Green";
 												};
 											};
 											class Item110
@@ -2626,7 +2626,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_mag_m713_Red";
+													value="RKSL_optic_EOT552X";
 												};
 											};
 											class Item111
@@ -2634,7 +2634,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Ballistic_Black_Gloves_Green";
+													value="rhsusf_acc_ACOG_wd";
 												};
 											};
 											class Item112
@@ -2642,7 +2642,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="RKSL_optic_EOT552X";
+													value="UK3CB_G_Ballistic_Black_Tactical_Gloves_Black";
 												};
 											};
 											class Item113
@@ -2650,7 +2650,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_ACOG_wd";
+													value="UK3CB_BAF_1Rnd_60mm_Mo_Flare_White";
 												};
 											};
 											class Item114
@@ -2658,7 +2658,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Ballistic_Black_Tactical_Gloves_Black";
+													value="rhs_mag_m716_yellow";
 												};
 											};
 											class Item115
@@ -2666,7 +2666,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_1Rnd_60mm_Mo_Flare_White";
+													value="ACM_Stethoscope";
 												};
 											};
 											class Item116
@@ -2674,7 +2674,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_mag_m716_yellow";
+													value="ACM_Syringe_1";
 												};
 											};
 											class Item117
@@ -2682,7 +2682,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Stethoscope";
+													value="ACM_Vial_Ondansetron";
 												};
 											};
 											class Item118
@@ -2690,7 +2690,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Syringe_1";
+													value="UK3CB_BAF_AT4_CS_AP_Launcher";
 												};
 											};
 											class Item119
@@ -2698,7 +2698,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Vial_Ondansetron";
+													value="launch_MRAWS_green_rail_F";
 												};
 											};
 											class Item120
@@ -2706,7 +2706,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_AT4_CS_AP_Launcher";
+													value="UK3CB_BAF_SUSAT";
 												};
 											};
 											class Item121
@@ -2714,7 +2714,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="launch_MRAWS_green_rail_F";
+													value="ACE_muzzle_mzls_smg_02";
 												};
 											};
 											class Item122
@@ -2722,7 +2722,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_SUSAT";
+													value="MCC_MLOK_AFG_OD";
 												};
 											};
 											class Item123
@@ -2730,7 +2730,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_muzzle_mzls_smg_02";
+													value="rhsusf_bino_lerca_1200_tan";
 												};
 											};
 											class Item124
@@ -2738,7 +2738,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_MLOK_AFG_OD";
+													value="ACE_Chemlight_HiWhite";
 												};
 											};
 											class Item125
@@ -2746,7 +2746,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_bino_lerca_1200_tan";
+													value="ACE_40mm_Flare_green";
 												};
 											};
 											class Item126
@@ -2754,7 +2754,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_Chemlight_HiWhite";
+													value="rhs_ec75_mag";
 												};
 											};
 											class Item127
@@ -2762,7 +2762,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_40mm_Flare_green";
+													value="ACM_IO_EZ";
 												};
 											};
 											class Item128
@@ -2770,7 +2770,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_M14";
+													value="MCC_KS3_FDE_SLK";
 												};
 											};
 											class Item129
@@ -2778,7 +2778,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_ec75_mag";
+													value="UK3CB_BAF_SpecterLDS";
 												};
 											};
 											class Item130
@@ -2786,7 +2786,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_IO_EZ";
+													value="MCC_EXPS3_FDE";
 												};
 											};
 											class Item131
@@ -2794,7 +2794,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS3_FDE_SLK";
+													value="MCC_MLOK_MVG_FDE";
 												};
 											};
 											class Item132
@@ -2802,7 +2802,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_SpecterLDS";
+													value="rhsusf_shemagh2_gogg_tan";
 												};
 											};
 											class Item133
@@ -2810,7 +2810,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_EXPS3_FDE";
+													value="rhs_mag_M433_HEDP";
 												};
 											};
 											class Item134
@@ -2818,7 +2818,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_MLOK_MVG_FDE";
+													value="rhsusf_oakley_goggles_clr";
 												};
 											};
 											class Item135
@@ -2826,7 +2826,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_shemagh2_gogg_tan";
+													value="rhsusf_oakley_goggles_ylw";
 												};
 											};
 											class Item136
@@ -2834,7 +2834,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_mag_M433_HEDP";
+													value="B_Kitbag_mcamo";
 												};
 											};
 											class Item137
@@ -2842,7 +2842,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_oakley_goggles_clr";
+													value="UK3CB_G_Tactical_Black_Gloves_Green";
 												};
 											};
 											class Item138
@@ -2850,7 +2850,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_oakley_goggles_ylw";
+													value="ACM_Vial_CalciumChloride";
 												};
 											};
 											class Item139
@@ -2858,7 +2858,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="B_Kitbag_mcamo";
+													value="ACM_Vial_TXA";
 												};
 											};
 											class Item140
@@ -2866,7 +2866,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Black_Gloves_Green";
+													value="ACE_salineIV_500";
 												};
 											};
 											class Item141
@@ -2874,7 +2874,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Vial_CalciumChloride";
+													value="ACM_Vial_Adenosine";
 												};
 											};
 											class Item142
@@ -2882,7 +2882,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Vial_TXA";
+													value="ACE_salineIV_250";
 												};
 											};
 											class Item143
@@ -2890,7 +2890,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_salineIV_500";
+													value="ACM_Vial_Amiodarone";
 												};
 											};
 											class Item144
@@ -2898,7 +2898,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Vial_Adenosine";
+													value="ACM_Syringe_10";
 												};
 											};
 											class Item145
@@ -2906,7 +2906,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_salineIV_250";
+													value="ACE_plasmaIV_250";
 												};
 											};
 											class Item146
@@ -2914,7 +2914,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Vial_Amiodarone";
+													value="ACM_Spray_Naloxone";
 												};
 											};
 											class Item147
@@ -2922,7 +2922,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Syringe_10";
+													value="rhs_weap_m240G";
 												};
 											};
 											class Item148
@@ -2930,7 +2930,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_plasmaIV_250";
+													value="MCC_KS2_BLK_SLK";
 												};
 											};
 											class Item149
@@ -2938,7 +2938,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Spray_Naloxone";
+													value="launch_MRAWS_green_F";
 												};
 											};
 											class Item150
@@ -2946,7 +2946,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_weap_m240G";
+													value="rhsusf_acc_g33_xps3";
 												};
 											};
 											class Item151
@@ -2954,7 +2954,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS2_BLK_SLK";
+													value="G_Bandanna_khk";
 												};
 											};
 											class Item152
@@ -2962,7 +2962,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="launch_MRAWS_green_F";
+													value="rhsusf_ihadss";
 												};
 											};
 											class Item153
@@ -2970,7 +2970,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_g33_xps3";
+													value="UK3CB_G_Ballistic_Black";
 												};
 											};
 											class Item154
@@ -2978,7 +2978,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="G_Bandanna_khk";
+													value="UK3CB_BAF_762_100Rnd";
 												};
 											};
 											class Item155
@@ -2986,7 +2986,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_ihadss";
+													value="UK3CB_G_Ballistic_Black_Tactical_Gloves_Tan_Headset";
 												};
 											};
 											class Item156
@@ -2994,7 +2994,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Ballistic_Black";
+													value="rhsusf_acc_ACOG_MDO";
 												};
 											};
 											class Item157
@@ -3002,7 +3002,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_762_100Rnd";
+													value="rhsusf_acc_ACOG_RMR";
 												};
 											};
 											class Item158
@@ -3010,7 +3010,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Ballistic_Black_Tactical_Gloves_Tan_Headset";
+													value="MCC_B5_OD";
 												};
 											};
 											class Item159
@@ -3018,7 +3018,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_ACOG_MDO";
+													value="UK3CB_G_Tactical_Clear_Gloves_Tan";
 												};
 											};
 											class Item160
@@ -3026,7 +3026,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_ACOG_RMR";
+													value="SmokeShell";
 												};
 											};
 											class Item161
@@ -3034,7 +3034,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_B5_OD";
+													value="rhs_googles_orange";
 												};
 											};
 											class Item162
@@ -3042,7 +3042,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Clear_Gloves_Tan";
+													value="UK3CB_G_Face_Wrap_01";
 												};
 											};
 											class Item163
@@ -3050,7 +3050,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="SmokeShell";
+													value="ACE_artilleryTable";
 												};
 											};
 											class Item164
@@ -3058,7 +3058,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_googles_orange";
+													value="ACE_bodyBag_blue";
 												};
 											};
 											class Item165
@@ -3066,7 +3066,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Face_Wrap_01";
+													value="ItemMicroDAGRMisc";
 												};
 											};
 											class Item166
@@ -3074,7 +3074,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_artilleryTable";
+													value="MCC_KS1_BLK_Bravo";
 												};
 											};
 											class Item167
@@ -3082,7 +3082,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_bodyBag_blue";
+													value="UK3CB_BAF_TA648";
 												};
 											};
 											class Item168
@@ -3090,7 +3090,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ItemMicroDAGRMisc";
+													value="RKSL_optic_EOT552X_C";
 												};
 											};
 											class Item169
@@ -3098,7 +3098,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS1_BLK_Bravo";
+													value="ACE_40mm_Flare_ir";
 												};
 											};
 											class Item170
@@ -3106,7 +3106,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_TA648";
+													value="UK3CB_G_Bandanna_aviator_flora_alt";
 												};
 											};
 											class Item171
@@ -3114,7 +3114,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="RKSL_optic_EOT552X_C";
+													value="G_Combat";
 												};
 											};
 											class Item172
@@ -3122,7 +3122,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_40mm_Flare_ir";
+													value="B_UAV_01_backpack_F";
 												};
 											};
 											class Item173
@@ -3130,7 +3130,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Bandanna_aviator_flora_alt";
+													value="rhsusf_hgu56p_visor_green";
 												};
 											};
 											class Item174
@@ -3138,7 +3138,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="G_Combat";
+													value="UK3CB_G_Balaclava2_BLK";
 												};
 											};
 											class Item175
@@ -3146,7 +3146,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="B_UAV_01_backpack_F";
+													value="ACM_IV_14g";
 												};
 											};
 											class Item176
@@ -3154,7 +3154,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_hgu56p_visor_green";
+													value="ACE_plasmaIV";
 												};
 											};
 											class Item177
@@ -3162,7 +3162,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Balaclava2_BLK";
+													value="ACM_IO_FAST";
 												};
 											};
 											class Item178
@@ -3170,7 +3170,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_IV_14g";
+													value="MCC_KS1_FDE_SLK";
 												};
 											};
 											class Item179
@@ -3178,7 +3178,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_plasmaIV";
+													value="MCC_KS2_FDE_Bravo";
 												};
 											};
 											class Item180
@@ -3186,7 +3186,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_IO_FAST";
+													value="MCC_KS2_BLK_CTR";
 												};
 											};
 											class Item181
@@ -3194,7 +3194,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS1_FDE_SLK";
+													value="UK3CB_BAF_L129A1";
 												};
 											};
 											class Item182
@@ -3202,7 +3202,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS2_FDE_Bravo";
+													value="rhsusf_acc_g33_T1";
 												};
 											};
 											class Item183
@@ -3210,7 +3210,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS2_BLK_CTR";
+													value="UK3CB_BAF_Silencer_L115A3";
 												};
 											};
 											class Item184
@@ -3218,7 +3218,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_L129A1";
+													value="MCC_DD_VG_FDE";
 												};
 											};
 											class Item185
@@ -3226,7 +3226,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_g33_T1";
+													value="G_Tactical_Clear";
 												};
 											};
 											class Item186
@@ -3234,7 +3234,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_Silencer_L115A3";
+													value="rhs_googles_yellow";
 												};
 											};
 											class Item187
@@ -3242,7 +3242,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_DD_VG_FDE";
+													value="ACE_Chemlight_HiBlue";
 												};
 											};
 											class Item188
@@ -3250,7 +3250,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="G_Tactical_Clear";
+													value="rhsusf_hgu56p_visor_black";
 												};
 											};
 											class Item189
@@ -3258,7 +3258,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_googles_yellow";
+													value="ACM_Vial_Fentanyl";
 												};
 											};
 											class Item190
@@ -3266,7 +3266,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_Chemlight_HiBlue";
+													value="ACM_FieldBloodTransfusionKit_250";
 												};
 											};
 											class Item191
@@ -3274,7 +3274,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_hgu56p_visor_black";
+													value="ACM_PressureBandage";
 												};
 											};
 											class Item192
@@ -3282,7 +3282,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Vial_Fentanyl";
+													value="ACE_bodyBag";
 												};
 											};
 											class Item193
@@ -3290,7 +3290,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_FieldBloodTransfusionKit_250";
+													value="ACE_morphine";
 												};
 											};
 											class Item194
@@ -3298,7 +3298,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_PressureBandage";
+													value="rhs_weap_mk18_m320";
 												};
 											};
 											class Item195
@@ -3306,7 +3306,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_bodyBag";
+													value="MCC_KS3_BLK_SLK";
 												};
 											};
 											class Item196
@@ -3314,7 +3314,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_morphine";
+													value="rhsusf_acc_compm4";
 												};
 											};
 											class Item197
@@ -3322,7 +3322,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_weap_mk18_m320";
+													value="RKSL_optic_EOT552";
 												};
 											};
 											class Item198
@@ -3330,7 +3330,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS3_BLK_SLK";
+													value="rhsusf_acc_su230a_c";
 												};
 											};
 											class Item199
@@ -3338,7 +3338,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_compm4";
+													value="MCC_B5_FDE";
 												};
 											};
 											class Item200
@@ -3346,7 +3346,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="RKSL_optic_EOT552";
+													value="G_Bandanna_Vampire_01";
 												};
 											};
 											class Item201
@@ -3354,7 +3354,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_su230a_c";
+													value="B_UAV_06_backpack_F";
 												};
 											};
 											class Item202
@@ -3362,7 +3362,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_B5_FDE";
+													value="UK3CB_G_Ballistic_Black_Gloves_Black_Headset";
 												};
 											};
 											class Item203
@@ -3370,7 +3370,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="G_Bandanna_Vampire_01";
+													value="Laserdesignator_03";
 												};
 											};
 											class Item204
@@ -3378,7 +3378,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="B_UAV_06_backpack_F";
+													value="G_Aviator";
 												};
 											};
 											class Item205
@@ -3386,7 +3386,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Ballistic_Black_Gloves_Black_Headset";
+													value="rhsusf_ANPVS_14";
 												};
 											};
 											class Item206
@@ -3394,7 +3394,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="Laserdesignator_03";
+													value="UK3CB_G_Tactical_Black_Gloves_Black";
 												};
 											};
 											class Item207
@@ -3402,7 +3402,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="G_Aviator";
+													value="rhsusf_hgu56p_mask";
 												};
 											};
 											class Item208
@@ -3410,7 +3410,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_ANPVS_14";
+													value="UK3CB_G_Bandanna_winter";
 												};
 											};
 											class Item209
@@ -3418,7 +3418,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Black_Gloves_Black";
+													value="UK3CB_G_Bandanna_winter_flora_alt";
 												};
 											};
 											class Item210
@@ -3426,7 +3426,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_hgu56p_mask";
+													value="UK3CB_G_Bandanna_white_check";
 												};
 											};
 											class Item211
@@ -3434,7 +3434,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Bandanna_winter";
+													value="rhsusf_hgu56p_black";
 												};
 											};
 											class Item212
@@ -3442,7 +3442,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Bandanna_winter_flora_alt";
+													value="ACE_Chemlight_HiGreen";
 												};
 											};
 											class Item213
@@ -3450,7 +3450,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Bandanna_white_check";
+													value="ACE_SpraypaintGreen";
 												};
 											};
 											class Item214
@@ -3458,7 +3458,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_hgu56p_black";
+													value="MCC_KS4_BLK_SLK";
 												};
 											};
 											class Item215
@@ -3466,7 +3466,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_Chemlight_HiGreen";
+													value="MCC_KS2_BLK_Bravo";
 												};
 											};
 											class Item216
@@ -3474,7 +3474,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_SpraypaintGreen";
+													value="rhsusf_acc_anpeq16a_top";
 												};
 											};
 											class Item217
@@ -3482,7 +3482,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS4_BLK_SLK";
+													value="ACE_DBAL_A3_Red";
 												};
 											};
 											class Item218
@@ -3490,7 +3490,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS2_BLK_Bravo";
+													value="ACE_muzzle_mzls_H";
 												};
 											};
 											class Item219
@@ -3498,7 +3498,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_anpeq16a_top";
+													value="UK3CB_G_Tactical_Black";
 												};
 											};
 											class Item220
@@ -3506,7 +3506,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_DBAL_A3_Red";
+													value="G_Squares_Tinted";
 												};
 											};
 											class Item221
@@ -3514,7 +3514,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_muzzle_mzls_H";
+													value="rhs_mag_m714_White";
 												};
 											};
 											class Item222
@@ -3522,7 +3522,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Black";
+													value="UK3CB_G_Bandanna_brown_check";
 												};
 											};
 											class Item223
@@ -3530,7 +3530,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="G_Squares_Tinted";
+													value="rhsusf_hgu56p_visor_mask_green";
 												};
 											};
 											class Item224
@@ -3538,7 +3538,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_mag_m714_White";
+													value="UK3CB_G_Tactical_Black_Gloves_Tan";
 												};
 											};
 											class Item225
@@ -3546,7 +3546,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Bandanna_brown_check";
+													value="ACE_HandFlare_White";
 												};
 											};
 											class Item226
@@ -3554,7 +3554,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_hgu56p_visor_mask_green";
+													value="ACE_tourniquet";
 												};
 											};
 											class Item227
@@ -3562,7 +3562,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Black_Gloves_Tan";
+													value="UK3CB_BAF_M6_RangeTable";
 												};
 											};
 											class Item228
@@ -3570,7 +3570,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_HandFlare_White";
+													value="ACE_Canteen";
 												};
 											};
 											class Item229
@@ -3578,7 +3578,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_tourniquet";
+													value="MCC_KS1_FDE_CTR";
 												};
 											};
 											class Item230
@@ -3586,7 +3586,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_M6_RangeTable";
+													value="MCC_Romeo9t_BLK_Down";
 												};
 											};
 											class Item231
@@ -3594,7 +3594,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_Canteen";
+													value="MCC_MicroT2_Down";
 												};
 											};
 											class Item232
@@ -3602,7 +3602,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS1_FDE_CTR";
+													value="MCC_Romeo9t_fde";
 												};
 											};
 											class Item233
@@ -3610,7 +3610,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_Romeo9t_BLK_Down";
+													value="MCC_MLOK_AFG_GRY";
 												};
 											};
 											class Item234
@@ -3618,7 +3618,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_MicroT2_Down";
+													value="ACE_NonSteerableParachute";
 												};
 											};
 											class Item235
@@ -3626,7 +3626,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_Romeo9t_fde";
+													value="UK3CB_BAF_Javelin_CLU";
 												};
 											};
 											class Item236
@@ -3634,7 +3634,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_MLOK_AFG_GRY";
+													value="ACE_Chemlight_HiYellow";
 												};
 											};
 											class Item237
@@ -3642,7 +3642,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_NonSteerableParachute";
+													value="rhsusf_ANPVS_15";
 												};
 											};
 											class Item238
@@ -3650,7 +3650,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_Javelin_CLU";
+													value="ItemCompass";
 												};
 											};
 											class Item239
@@ -3658,7 +3658,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_Chemlight_HiYellow";
+													value="ACE_UAVBattery";
 												};
 											};
 											class Item240
@@ -3666,7 +3666,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_ANPVS_15";
+													value="ACM_Vial_Lidocaine";
 												};
 											};
 											class Item241
@@ -3674,7 +3674,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ItemCompass";
+													value="ACM_Inhaler_Penthrox";
 												};
 											};
 											class Item242
@@ -3682,7 +3682,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_UAVBattery";
+													value="UK3CB_BAF_AT4_CS_AT_Launcher";
 												};
 											};
 											class Item243
@@ -3690,7 +3690,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Vial_Lidocaine";
+													value="rhsusf_acc_eotech_xps3";
 												};
 											};
 											class Item244
@@ -3698,7 +3698,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Inhaler_Penthrox";
+													value="UK3CB_BAF_Silencer_L85";
 												};
 											};
 											class Item245
@@ -3706,7 +3706,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_AT4_CS_AT_Launcher";
+													value="UK3CB_underbarrel_acc_fgrip";
 												};
 											};
 											class Item246
@@ -3714,7 +3714,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_eotech_xps3";
+													value="UK3CB_G_Ballistic_Black_Tactical_Gloves_Black_Headset";
 												};
 											};
 											class Item247
@@ -3722,7 +3722,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_Silencer_L85";
+													value="rhsusf_shemagh_gogg_tan";
 												};
 											};
 											class Item248
@@ -3730,7 +3730,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_underbarrel_acc_fgrip";
+													value="UK3CB_G_Ballistic_Black_Tactical_Gloves_Tan";
 												};
 											};
 											class Item249
@@ -3738,7 +3738,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Ballistic_Black_Tactical_Gloves_Black_Headset";
+													value="UK3CB_G_Tactical_Gloves_Black";
 												};
 											};
 											class Item250
@@ -3746,7 +3746,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_shemagh_gogg_tan";
+													value="rhsusf_hgu56p_visor";
 												};
 											};
 											class Item251
@@ -3754,7 +3754,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Ballistic_Black_Tactical_Gloves_Tan";
+													value="Chemlight_red";
 												};
 											};
 											class Item252
@@ -3762,7 +3762,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Gloves_Black";
+													value="ACE_DefusalKit";
 												};
 											};
 											class Item253
@@ -3770,7 +3770,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_hgu56p_visor";
+													value="ACM_ThoracostomyKit";
 												};
 											};
 											class Item254
@@ -3778,7 +3778,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="Chemlight_red";
+													value="UK3CB_BAF_L119A1_RIS";
 												};
 											};
 											class Item255
@@ -3786,7 +3786,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_DefusalKit";
+													value="UK3CB_BAF_L22A2";
 												};
 											};
 											class Item256
@@ -3794,7 +3794,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_ThoracostomyKit";
+													value="rhs_weap_mk18_KAC";
 												};
 											};
 											class Item257
@@ -3802,7 +3802,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_L119A1_RIS";
+													value="UK3CB_BAF_L131A1";
 												};
 											};
 											class Item258
@@ -3810,7 +3810,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_L22A2";
+													value="rhsusf_acc_su230_mrds";
 												};
 											};
 											class Item259
@@ -3818,7 +3818,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_weap_mk18_KAC";
+													value="rhsusf_acc_nt4_black";
 												};
 											};
 											class Item260
@@ -3826,7 +3826,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_L131A1";
+													value="UK3CB_underbarrel_acc_bipod";
 												};
 											};
 											class Item261
@@ -3834,7 +3834,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_su230_mrds";
+													value="rhs_mag_M583A1_white";
 												};
 											};
 											class Item262
@@ -3842,7 +3842,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_nt4_black";
+													value="SmokeShellBlue";
 												};
 											};
 											class Item263
@@ -3850,7 +3850,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_underbarrel_acc_bipod";
+													value="UK3CB_G_Bandanna_aviator_green_check";
 												};
 											};
 											class Item264
@@ -3858,7 +3858,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_mag_M583A1_white";
+													value="ACE_M26_Clacker";
 												};
 											};
 											class Item265
@@ -3866,7 +3866,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="SmokeShellBlue";
+													value="launch_MRAWS_sand_rail_F";
 												};
 											};
 											class Item266
@@ -3874,7 +3874,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Bandanna_aviator_green_check";
+													value="launch_MRAWS_olive_F";
 												};
 											};
 											class Item267
@@ -3882,7 +3882,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_M26_Clacker";
+													value="hgun_esd_01_F";
 												};
 											};
 											class Item268
@@ -3890,7 +3890,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="launch_MRAWS_sand_rail_F";
+													value="rhsusf_acc_su230_c";
 												};
 											};
 											class Item269
@@ -3898,7 +3898,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="launch_MRAWS_olive_F";
+													value="RKSL_optic_EOT552_C";
 												};
 											};
 											class Item270
@@ -3906,7 +3906,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="hgun_esd_01_F";
+													value="MCC_B5_TS";
 												};
 											};
 											class Item271
@@ -3914,7 +3914,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_su230_c";
+													value="MCC_MLOK_AFG_FDE";
 												};
 											};
 											class Item272
@@ -3922,7 +3922,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="RKSL_optic_EOT552_C";
+													value="MCC_BCM_KAG_BLK";
 												};
 											};
 											class Item273
@@ -3930,7 +3930,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_B5_TS";
+													value="MCC_MLOK_AFG_BLK";
 												};
 											};
 											class Item274
@@ -3938,7 +3938,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_MLOK_AFG_FDE";
+													value="MCC_B5_BLK";
 												};
 											};
 											class Item275
@@ -3946,7 +3946,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_BCM_KAG_BLK";
+													value="UK3CB_G_Tactical_Clear";
 												};
 											};
 											class Item276
@@ -3954,7 +3954,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_MLOK_AFG_BLK";
+													value="UK3CB_G_Ballistic_Black_Gloves_Tan_Headset";
 												};
 											};
 											class Item277
@@ -3962,7 +3962,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_B5_BLK";
+													value="ACE_M84";
 												};
 											};
 											class Item278
@@ -3970,7 +3970,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Clear";
+													value="Chemlight_blue";
 												};
 											};
 											class Item279
@@ -3978,7 +3978,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Ballistic_Black_Gloves_Tan_Headset";
+													value="UK3CB_Glasses";
 												};
 											};
 											class Item280
@@ -3986,7 +3986,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_M84";
+													value="rhsusf_m112x4_mag";
 												};
 											};
 											class Item281
@@ -3994,7 +3994,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="Chemlight_blue";
+													value="ACM_BloodBag_ON_1000";
 												};
 											};
 											class Item282
@@ -4002,7 +4002,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_Glasses";
+													value="ACM_Autoinjector_ATNA";
 												};
 											};
 											class Item283
@@ -4010,7 +4010,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_m112x4_mag";
+													value="ACM_ACCUVAC";
 												};
 											};
 											class Item284
@@ -4018,7 +4018,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_BloodBag_ON_1000";
+													value="ACE_CableTie";
 												};
 											};
 											class Item285
@@ -4026,7 +4026,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Autoinjector_ATNA";
+													value="ACM_SuctionBag";
 												};
 											};
 											class Item286
@@ -4034,7 +4034,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_ACCUVAC";
+													value="UK3CB_BAF_L119A1";
 												};
 											};
 											class Item287
@@ -4042,7 +4042,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_CableTie";
+													value="rhs_weap_m240B";
 												};
 											};
 											class Item288
@@ -4050,7 +4050,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_SuctionBag";
+													value="UK3CB_BAF_L16_Tripod";
 												};
 											};
 											class Item289
@@ -4058,7 +4058,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_L119A1";
+													value="MCC_MicroT2";
 												};
 											};
 											class Item290
@@ -4066,7 +4066,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_weap_m240B";
+													value="MCC_DD_VG_BLK";
 												};
 											};
 											class Item291
@@ -4074,7 +4074,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_L16_Tripod";
+													value="rhsusf_acc_grip3";
 												};
 											};
 											class Item292
@@ -4082,7 +4082,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_MicroT2";
+													value="MCC_B5_CB";
 												};
 											};
 											class Item293
@@ -4090,7 +4090,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_DD_VG_BLK";
+													value="rhssaf_veil_Green";
 												};
 											};
 											class Item294
@@ -4098,7 +4098,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_grip3";
+													value="ACE_Chemlight_HiRed";
 												};
 											};
 											class Item295
@@ -4106,7 +4106,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_B5_CB";
+													value="UK3CB_BAF_1Rnd_60mm_Mo_Shells";
 												};
 											};
 											class Item296
@@ -4114,7 +4114,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhssaf_veil_Green";
+													value="ACE_HuntIR_monitor";
 												};
 											};
 											class Item297
@@ -4122,7 +4122,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_Chemlight_HiRed";
+													value="ACM_Vial_Atropine";
 												};
 											};
 											class Item298
@@ -4130,7 +4130,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_1Rnd_60mm_Mo_Shells";
+													value="ACE_MapTools";
 												};
 											};
 											class Item299
@@ -4138,7 +4138,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_HuntIR_monitor";
+													value="ACE_rope27";
 												};
 											};
 											class Item300
@@ -4146,7 +4146,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Vial_Atropine";
+													value="UK3CB_BAF_TA31F";
 												};
 											};
 											class Item301
@@ -4154,7 +4154,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_MapTools";
+													value="UK3CB_underbarrel_acc_grippod_t";
 												};
 											};
 											class Item302
@@ -4162,7 +4162,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_rope27";
+													value="B_UavTerminal";
 												};
 											};
 											class Item303
@@ -4170,7 +4170,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_TA31F";
+													value="SmokeShellYellow";
 												};
 											};
 											class Item304
@@ -4178,7 +4178,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_underbarrel_acc_grippod_t";
+													value="UK3CB_G_Balaclava2_DES";
 												};
 											};
 											class Item305
@@ -4186,7 +4186,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_G_Tactical_Yellow";
+													value="UK3CB_G_Tactical_Gloves_Green";
 												};
 											};
 											class Item306
@@ -4194,7 +4194,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="B_UavTerminal";
+													value="UK3CB_BAF_1Rnd_60mm_Mo_Smoke_White";
 												};
 											};
 											class Item307
@@ -4202,7 +4202,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="SmokeShellYellow";
+													value="ACM_Vial_Ketamine";
 												};
 											};
 											class Item308
@@ -4210,7 +4210,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Balaclava2_DES";
+													value="UK3CB_BAF_L110_762";
 												};
 											};
 											class Item309
@@ -4218,7 +4218,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Gloves_Green";
+													value="MCC_KS4_BLK_CTR";
 												};
 											};
 											class Item310
@@ -4226,7 +4226,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_1Rnd_60mm_Mo_Smoke_White";
+													value="ACE_VMM3";
 												};
 											};
 											class Item311
@@ -4234,7 +4234,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Vial_Ketamine";
+													value="MCC_EXPS3_BLK";
 												};
 											};
 											class Item312
@@ -4242,7 +4242,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_L110_762";
+													value="MCC_B5_MC";
 												};
 											};
 											class Item313
@@ -4250,7 +4250,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS4_BLK_CTR";
+													value="rhsusf_acc_tdstubby_blk";
 												};
 											};
 											class Item314
@@ -4258,7 +4258,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_VMM3";
+													value="UK3CB_underbarrel_acc_grippod_d";
 												};
 											};
 											class Item315
@@ -4266,7 +4266,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_EXPS3_BLK";
+													value="rhsusf_acc_grip3_tan";
 												};
 											};
 											class Item316
@@ -4274,7 +4274,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_B5_MC";
+													value="Laserbatteries";
 												};
 											};
 											class Item317
@@ -4282,7 +4282,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_tdstubby_blk";
+													value="G_Bandanna_aviator";
 												};
 											};
 											class Item318
@@ -4290,7 +4290,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_underbarrel_acc_grippod_d";
+													value="UK3CB_G_Tactical_Clear_Tactical_Gloves_Green";
 												};
 											};
 											class Item319
@@ -4298,7 +4298,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_grip3_tan";
+													value="rhs_fim92_mag";
 												};
 											};
 											class Item320
@@ -4306,7 +4306,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="Laserbatteries";
+													value="ACE_HandFlare_Red";
 												};
 											};
 											class Item321
@@ -4314,7 +4314,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="G_Bandanna_aviator";
+													value="UK3CB_G_Ballistic_Black_Tactical_Gloves_Green";
 												};
 											};
 											class Item322
@@ -4322,7 +4322,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Clear_Tactical_Gloves_Green";
+													value="ACM_PulseOximeter";
 												};
 											};
 											class Item323
@@ -4330,7 +4330,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_fim92_mag";
+													value="ACM_IGel";
 												};
 											};
 											class Item324
@@ -4338,7 +4338,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_HandFlare_Red";
+													value="UK3CB_BAF_L7A2";
 												};
 											};
 											class Item325
@@ -4346,7 +4346,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Ballistic_Black_Tactical_Gloves_Green";
+													value="MCC_KS3_BLK_CTR";
 												};
 											};
 											class Item326
@@ -4354,7 +4354,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_PulseOximeter";
+													value="MCC_EXPS3_BLK_Down";
 												};
 											};
 											class Item327
@@ -4362,7 +4362,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_IGel";
+													value="ACE_muzzle_mzls_L";
 												};
 											};
 											class Item328
@@ -4370,7 +4370,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_L7A2";
+													value="UK3CB_underbarrel_acc_grippod";
 												};
 											};
 											class Item329
@@ -4378,7 +4378,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS3_BLK_CTR";
+													value="MCC_DD_VG_GRY";
 												};
 											};
 											class Item330
@@ -4386,7 +4386,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_EXPS3_BLK_Down";
+													value="UK3CB_G_Bandanna_green_check";
 												};
 											};
 											class Item331
@@ -4394,7 +4394,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_muzzle_mzls_L";
+													value="UK3CB_G_Ballistic_Black_Gloves_Black";
 												};
 											};
 											class Item332
@@ -4402,7 +4402,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_underbarrel_acc_grippod";
+													value="ACM_ChestTubeKit";
 												};
 											};
 											class Item333
@@ -4410,7 +4410,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_DD_VG_GRY";
+													value="ACM_NCDKit";
 												};
 											};
 											class Item334
@@ -4418,7 +4418,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Bandanna_green_check";
+													value="ACM_Autoinjector_Midazolam";
 												};
 											};
 											class Item335
@@ -4426,7 +4426,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Ballistic_Black_Gloves_Black";
+													value="ACE_SpareBarrel";
 												};
 											};
 											class Item336
@@ -4434,7 +4434,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_ChestTubeKit";
+													value="ACM_BloodBag_ON_250";
 												};
 											};
 											class Item337
@@ -4442,7 +4442,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_NCDKit";
+													value="UK3CB_BAF_L134A1";
 												};
 											};
 											class Item338
@@ -4450,7 +4450,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Autoinjector_Midazolam";
+													value="rhsusf_acc_g33_xps3_tan";
 												};
 											};
 											class Item339
@@ -4458,7 +4458,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_SpareBarrel";
+													value="MCC_EXPS3_FDE_Down";
 												};
 											};
 											class Item340
@@ -4466,7 +4466,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_BloodBag_ON_250";
+													value="RKSL_optic_LDS_C";
 												};
 											};
 											class Item341
@@ -4474,7 +4474,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_L134A1";
+													value="ACE_muzzle_mzls_93mmg";
 												};
 											};
 											class Item342
@@ -4482,7 +4482,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_g33_xps3_tan";
+													value="MCC_MLOK_MVG_GRY";
 												};
 											};
 											class Item343
@@ -4490,7 +4490,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_EXPS3_FDE_Down";
+													value="rhsusf_oakley_goggles_blk";
 												};
 											};
 											class Item344
@@ -4498,7 +4498,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="RKSL_optic_LDS_C";
+													value="UK3CB_BAF_762_L42A1_20Rnd";
 												};
 											};
 											class Item345
@@ -4506,7 +4506,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_muzzle_mzls_93mmg";
+													value="RHS_jetpilot_usaf";
 												};
 											};
 											class Item346
@@ -4514,7 +4514,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_MLOK_MVG_GRY";
+													value="UK3CB_G_Gloves_Tan";
 												};
 											};
 											class Item347
@@ -4522,7 +4522,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_oakley_goggles_blk";
+													value="ACE_salineIV";
 												};
 											};
 											class Item348
@@ -4530,7 +4530,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_762_L42A1_20Rnd";
+													value="ACM_Vial_Morphine";
 												};
 											};
 											class Item349
@@ -4538,7 +4538,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="RHS_jetpilot_usaf";
+													value="ACE_microDAGR";
 												};
 											};
 											class Item350
@@ -4546,7 +4546,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Gloves_Tan";
+													value="ACM_AmmoniaInhalant";
 												};
 											};
 											class Item351
@@ -4554,7 +4554,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_salineIV";
+													value="MCC_KS3_FDE_Bravo";
 												};
 											};
 											class Item352
@@ -4562,7 +4562,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Vial_Morphine";
+													value="UK3CB_BAF_Tripod";
 												};
 											};
 											class Item353
@@ -4570,7 +4570,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_microDAGR";
+													value="UK3CB_BAF_M6";
 												};
 											};
 											class Item354
@@ -4578,7 +4578,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_AmmoniaInhalant";
+													value="rhsusf_acc_su230a_mrds_c";
 												};
 											};
 											class Item355
@@ -4586,7 +4586,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS3_FDE_Bravo";
+													value="rhsusf_acc_nt4_tan";
 												};
 											};
 											class Item356
@@ -4594,7 +4594,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_Tripod";
+													value="UK3CB_underbarrel_acc_afg_t";
 												};
 											};
 											class Item357
@@ -4602,7 +4602,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_M6";
+													value="MCC_MLOK_MVG_OD";
 												};
 											};
 											class Item358
@@ -4610,7 +4610,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_su230a_mrds_c";
+													value="MCC_B5_GRY";
 												};
 											};
 											class Item359
@@ -4618,7 +4618,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_nt4_tan";
+													value="UK3CB_BAF_9_17Rnd";
 												};
 											};
 											class Item360
@@ -4626,7 +4626,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_underbarrel_acc_afg_t";
+													value="ACE_HandFlare_Green";
 												};
 											};
 											class Item361
@@ -4634,7 +4634,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_MLOK_MVG_OD";
+													value="UK3CB_G_Bandanna_aviator_winter_flora_alt";
 												};
 											};
 											class Item362
@@ -4642,7 +4642,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_B5_GRY";
+													value="Laserdesignator";
 												};
 											};
 											class Item363
@@ -4650,7 +4650,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_9_17Rnd";
+													value="UK3CB_BAF_762_100Rnd_T";
 												};
 											};
 											class Item364
@@ -4658,7 +4658,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_HandFlare_Green";
+													value="rhsusf_m112_mag";
 												};
 											};
 											class Item365
@@ -4666,7 +4666,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Bandanna_aviator_winter_flora_alt";
+													value="AMP_Breaching_Charge_Mag";
 												};
 											};
 											class Item366
@@ -4674,7 +4674,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="Laserdesignator";
+													value="ACE_surgicalKit";
 												};
 											};
 											class Item367
@@ -4682,7 +4682,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_762_100Rnd_T";
+													value="ACM_EmergencyTraumaDressing";
 												};
 											};
 											class Item368
@@ -4690,7 +4690,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_m112_mag";
+													value="ACE_personalAidKit";
 												};
 											};
 											class Item369
@@ -4698,7 +4698,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="AMP_Breaching_Charge_Mag";
+													value="rhs_weap_mk18_KAC_d";
 												};
 											};
 											class Item370
@@ -4706,7 +4706,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_surgicalKit";
+													value="UK3CB_BAF_L119A1_CQB";
 												};
 											};
 											class Item371
@@ -4714,7 +4714,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_EmergencyTraumaDressing";
+													value="rhs_weap_mk18";
 												};
 											};
 											class Item372
@@ -4722,7 +4722,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_personalAidKit";
+													value="rhsusf_acc_su230_mrds_c";
 												};
 											};
 											class Item373
@@ -4730,7 +4730,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_weap_mk18_KAC_d";
+													value="ACE_muzzle_mzls_338";
 												};
 											};
 											class Item374
@@ -4738,7 +4738,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_L119A1_CQB";
+													value="UK3CB_underbarrel_acc_afg_d";
 												};
 											};
 											class Item375
@@ -4746,7 +4746,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_weap_mk18";
+													value="UK3CB_G_Tactical_Clear_Gloves_Green";
 												};
 											};
 											class Item376
@@ -4754,7 +4754,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_su230_mrds_c";
+													value="UK3CB_G_Bandanna_aviator_brown_check";
 												};
 											};
 											class Item377
@@ -4762,7 +4762,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_muzzle_mzls_338";
+													value="rhsusf_bino_lerca_1200_black";
 												};
 											};
 											class Item378
@@ -4770,7 +4770,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_underbarrel_acc_afg_d";
+													value="SmokeShellGreen";
 												};
 											};
 											class Item379
@@ -4778,7 +4778,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Clear_Gloves_Green";
+													value="UK3CB_G_Gloves_Black";
 												};
 											};
 											class Item380
@@ -4786,7 +4786,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Bandanna_aviator_brown_check";
+													value="SmokeShellPurple";
 												};
 											};
 											class Item381
@@ -4794,7 +4794,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_bino_lerca_1200_black";
+													value="UK3CB_G_Ballistic_Black_Tactical_Gloves_Green_Headset";
 												};
 											};
 											class Item382
@@ -4802,7 +4802,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="SmokeShellGreen";
+													value="Chemlight_green";
 												};
 											};
 											class Item383
@@ -4810,7 +4810,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Gloves_Black";
+													value="ACM_OxygenTank_425";
 												};
 											};
 											class Item384
@@ -4818,7 +4818,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="SmokeShellPurple";
+													value="ACE_epinephrine";
 												};
 											};
 											class Item385
@@ -4826,7 +4826,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Ballistic_Black_Tactical_Gloves_Green_Headset";
+													value="ACM_NPA";
 												};
 											};
 											class Item386
@@ -4834,7 +4834,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="Chemlight_green";
+													value="MCC_KS4_FDE_SLK";
 												};
 											};
 											class Item387
@@ -4842,7 +4842,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_OxygenTank_425";
+													value="UK3CB_BAF_L111A1";
 												};
 											};
 											class Item388
@@ -4850,7 +4850,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_epinephrine";
+													value="MCC_Romeo9t_blk";
 												};
 											};
 											class Item389
@@ -4858,7 +4858,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_NPA";
+													value="MCC_BCM_VFG_FDE";
 												};
 											};
 											class Item390
@@ -4866,7 +4866,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS4_FDE_SLK";
+													value="ACE_Chemlight_Orange";
 												};
 											};
 											class Item391
@@ -4874,7 +4874,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_L111A1";
+													value="rhs_googles_black";
 												};
 											};
 											class Item392
@@ -4882,7 +4882,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_Romeo9t_blk";
+													value="G_Bandanna_tan";
 												};
 											};
 											class Item393
@@ -4890,7 +4890,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_BCM_VFG_FDE";
+													value="UK3CB_G_Tactical_Black_Tactical_Gloves_Green";
 												};
 											};
 											class Item394
@@ -4898,7 +4898,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_Chemlight_Orange";
+													value="UK3CB_G_Tactical_Clear_Tactical_Gloves_Black";
 												};
 											};
 											class Item395
@@ -4906,7 +4906,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_googles_black";
+													value="ToolKit";
 												};
 											};
 											class Item396
@@ -4914,7 +4914,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="G_Bandanna_tan";
+													value="ACM_CricKit";
 												};
 											};
 											class Item397
@@ -4922,7 +4922,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Black_Tactical_Gloves_Green";
+													value="ItemcTabHCam";
 												};
 											};
 											class Item398
@@ -4930,7 +4930,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Clear_Tactical_Gloves_Black";
+													value="ItemAndroidMisc";
 												};
 											};
 											class Item399
@@ -4938,7 +4938,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ToolKit";
+													value="ACE_plasmaIV_500";
 												};
 											};
 											class Item400
@@ -4946,7 +4946,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_CricKit";
+													value="ACM_Vial_Epinephrine";
 												};
 											};
 											class Item401
@@ -4954,7 +4954,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ItemcTabHCam";
+													value="MCC_KS4_FDE_CTR";
 												};
 											};
 											class Item402
@@ -4962,7 +4962,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ItemAndroidMisc";
+													value="rhs_weap_mk18_KAC_bk";
 												};
 											};
 											class Item403
@@ -4970,7 +4970,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_plasmaIV_500";
+													value="rhsusf_acc_ACOG_d";
 												};
 											};
 											class Item404
@@ -4978,7 +4978,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_Vial_Epinephrine";
+													value="UK3CB_BAF_SFFH";
 												};
 											};
 											class Item405
@@ -4986,7 +4986,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS4_FDE_CTR";
+													value="muzzle_antenna_02_f";
 												};
 											};
 											class Item406
@@ -4994,7 +4994,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhs_weap_mk18_KAC_bk";
+													value="UK3CB_G_Ballistic_Black_Gloves_Green_Headset";
 												};
 											};
 											class Item407
@@ -5002,7 +5002,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_acc_ACOG_d";
+													value="SmokeShellRed";
 												};
 											};
 											class Item408
@@ -5010,7 +5010,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_BAF_SFFH";
+													value="rhsusf_hgu56p_mask_green";
 												};
 											};
 											class Item409
@@ -5018,7 +5018,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="muzzle_antenna_02_f";
+													value="UK3CB_G_Tactical_Black_Tactical_Gloves_Black";
 												};
 											};
 											class Item410
@@ -5026,7 +5026,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Ballistic_Black_Gloves_Green_Headset";
+													value="WP_MAAWS_Mag";
 												};
 											};
 											class Item411
@@ -5034,7 +5034,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="SmokeShellRed";
+													value="ACE_HuntIR_M203";
 												};
 											};
 											class Item412
@@ -5042,7 +5042,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_hgu56p_mask_green";
+													value="ACM_AED";
 												};
 											};
 											class Item413
@@ -5050,7 +5050,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UK3CB_G_Tactical_Black_Tactical_Gloves_Black";
+													value="ACM_BVM";
 												};
 											};
 											class Item414
@@ -5058,7 +5058,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="WP_MAAWS_Mag";
+													value="ACE_IR_Strobe_Item";
 												};
 											};
 											class Item415
@@ -5066,7 +5066,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_HuntIR_M203";
+													value="MCC_KS1_BLK_CTR";
 												};
 											};
 											class Item416
@@ -5074,7 +5074,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_AED";
+													value="MCC_KS1_BLK_SLK";
 												};
 											};
 											class Item417
@@ -5082,7 +5082,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACM_BVM";
+													value="MCC_B5_WD";
 												};
 											};
 											class Item418
@@ -5090,7 +5090,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="ACE_IR_Strobe_Item";
+													value="rhsusf_cvc_green_alt_helmet";
 												};
 											};
 											class Item419
@@ -5098,7 +5098,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS1_BLK_CTR";
+													value="rhsusf_cvc_green_ess";
 												};
 											};
 											class Item420
@@ -5106,7 +5106,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_KS1_BLK_SLK";
+													value="TRF_BATLSKIN_REVISION";
 												};
 											};
 											class Item421
@@ -5114,7 +5114,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="MCC_B5_WD";
+													value="TRF_BATLSKIN_REVISION_STRIP_SCRIM";
 												};
 											};
 											class Item422
@@ -5122,7 +5122,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_cvc_green_alt_helmet";
+													value="TRF_BATLSKIN_REVISION_IR";
 												};
 											};
 											class Item423
@@ -5130,7 +5130,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="rhsusf_cvc_green_ess";
+													value="TRF_BATLSKIN_REVISION_NETTING";
 												};
 											};
 											class Item424
@@ -5138,7 +5138,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_BATLSKIN_REVISION";
+													value="TRF_BATLSKIN_REVISION_NETTING_IR";
 												};
 											};
 											class Item425
@@ -5146,7 +5146,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_BATLSKIN_REVISION_STRIP_SCRIM";
+													value="TRF_BATLSKIN_REVISION_SCRIM_OAK";
 												};
 											};
 											class Item426
@@ -5154,7 +5154,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_BATLSKIN_REVISION_TRFPRSN";
+													value="TRF_BATLSKIN_REVISION_CREW";
 												};
 											};
 											class Item427
@@ -5162,7 +5162,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_BATLSKIN_REVISION_IR";
+													value="TRF_BATLSKIN_REVISION_CREW_SCRIM";
 												};
 											};
 											class Item428
@@ -5170,7 +5170,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_BATLSKIN_REVISION_NETTING";
+													value="UKAF_1RIFLES_BERET_V1";
 												};
 											};
 											class Item429
@@ -5178,7 +5178,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_BATLSKIN_REVISION_NETTING_IR";
+													value="UKAF_1RIFLES_BERET_V2";
 												};
 											};
 											class Item430
@@ -5186,7 +5186,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_BATLSKIN_REVISION_SCRIM_OAK";
+													value="UKAF_AAC_BERET";
 												};
 											};
 											class Item431
@@ -5194,7 +5194,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_BATLSKIN_REVISION_CREW";
+													value="UKAF_KRH_BERET";
 												};
 											};
 											class Item432
@@ -5202,7 +5202,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_BATLSKIN_REVISION_CREW_SCRIM";
+													value="UKAF_QRH_BERET";
 												};
 											};
 											class Item433
@@ -5210,7 +5210,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_1RIFLES_BERET_V1";
+													value="UKAF_RNG_BERET_V1";
 												};
 											};
 											class Item434
@@ -5218,7 +5218,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_1RIFLES_BERET_V2";
+													value="UKAF_RNG_BERET_V2";
 												};
 											};
 											class Item435
@@ -5226,7 +5226,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_AAC_BERET";
+													value="UKAF_RAMS_BERET";
 												};
 											};
 											class Item436
@@ -5234,7 +5234,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_KRH_BERET";
+													value="UKAF_RAMS_PARA_BERET";
 												};
 											};
 											class Item437
@@ -5242,7 +5242,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_QRH_BERET";
+													value="UKAF_RLC_BERET";
 												};
 											};
 											class Item438
@@ -5250,7 +5250,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_RNG_BERET_V1";
+													value="UKAF_RTR_BERET";
 												};
 											};
 											class Item439
@@ -5258,7 +5258,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_RNG_BERET_V2";
+													value="UKAF_SG_BERET_V1";
 												};
 											};
 											class Item440
@@ -5266,7 +5266,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_RAMS_BERET";
+													value="UKAF_SG_BERET_V2";
 												};
 											};
 											class Item441
@@ -5274,7 +5274,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_RAMS_PARA_BERET";
+													value="UKAF_BOONIE";
 												};
 											};
 											class Item442
@@ -5282,7 +5282,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_RLC_BERET";
+													value="UKAF_1RIR_BERET";
 												};
 											};
 											class Item443
@@ -5290,7 +5290,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_RTR_BERET";
+													value="UKAF_1RIR2_BERET";
 												};
 											};
 											class Item444
@@ -5298,7 +5298,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_SG_BERET_V1";
+													value="TRF_FAST_SFHC";
 												};
 											};
 											class Item445
@@ -5306,7 +5306,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_SG_BERET_V2";
+													value="UKAF_RROS_1SCOTS_TOS";
 												};
 											};
 											class Item446
@@ -5314,7 +5314,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_BOONIE";
+													value="UKAF_RROS_2SCOTS_TOS";
 												};
 											};
 											class Item447
@@ -5322,7 +5322,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_1RIR_BERET";
+													value="UKAF_RROS_3SCOTS_TOS";
 												};
 											};
 											class Item448
@@ -5330,7 +5330,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_1RIR2_BERET";
+													value="UKAF_RROS_4SCOTS_TOS";
 												};
 											};
 											class Item449
@@ -5338,7 +5338,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_FAST_SFHC";
+													value="UKAF_RROS_5SCOTS_TOS";
 												};
 											};
 											class Item450
@@ -5346,7 +5346,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_RROS_1SCOTS_TOS";
+													value="TRF_FLIGHTSUIT_656SQN";
 												};
 											};
 											class Item451
@@ -5354,7 +5354,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_RROS_2SCOTS_TOS";
+													value="TRF_FLIGHTSUIT_BLANK";
 												};
 											};
 											class Item452
@@ -5362,7 +5362,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_RROS_3SCOTS_TOS";
+													value="TRF_CRYE_G4_BLNK_NG_FS_U";
 												};
 											};
 											class Item453
@@ -5370,7 +5370,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_RROS_4SCOTS_TOS";
+													value="TRF_CRYE_G4_BLNK_G_RS_U";
 												};
 											};
 											class Item454
@@ -5378,7 +5378,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_RROS_5SCOTS_TOS";
+													value="TRF_CRYE_G4_BLNK_NG_RS_U";
 												};
 											};
 											class Item455
@@ -5386,7 +5386,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_FLIGHTSUIT_656SQN";
+													value="TRF_CRYE_G4_BLNK_PCU_U";
 												};
 											};
 											class Item456
@@ -5394,7 +5394,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_FLIGHTSUIT_BLANK";
+													value="TRF_CS95_FS_NG_U";
 												};
 											};
 											class Item457
@@ -5402,7 +5402,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_CRYE_G4_BLNK_NG_FS_U";
+													value="TRF_CS95_FS_G_U";
 												};
 											};
 											class Item458
@@ -5410,7 +5410,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_CRYE_G4_BLNK_G_RS_U";
+													value="TRF_CS95_HS_NG_U";
 												};
 											};
 											class Item459
@@ -5418,7 +5418,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_CRYE_G4_BLNK_NG_RS_U";
+													value="TRF_CS95_HS_G_U";
 												};
 											};
 											class Item460
@@ -5426,7 +5426,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_CRYE_G4_BLNK_PCU_U";
+													value="TRF_CS95_RS_NG_U";
 												};
 											};
 											class Item461
@@ -5434,7 +5434,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_CS95_FS_NG_U";
+													value="TRF_CS95_RS_G_U";
 												};
 											};
 											class Item462
@@ -5442,7 +5442,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_CS95_FS_G_U";
+													value="TRF_PCS_FS_NG_U";
 												};
 											};
 											class Item463
@@ -5450,7 +5450,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_CS95_HS_NG_U";
+													value="TRF_PCS_FS_G_U";
 												};
 											};
 											class Item464
@@ -5458,7 +5458,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_CS95_HS_G_U";
+													value="TRF_PCS_HS_NG_U";
 												};
 											};
 											class Item465
@@ -5466,7 +5466,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_CS95_RS_NG_U";
+													value="TRF_PCS_HS_G_U";
 												};
 											};
 											class Item466
@@ -5474,7 +5474,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_CS95_RS_G_U";
+													value="TRF_SMOCK_NG_U";
 												};
 											};
 											class Item467
@@ -5482,7 +5482,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_PCS_FS_NG_U";
+													value="TRF_SMOCK_G_U";
 												};
 											};
 											class Item468
@@ -5490,7 +5490,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_PCS_FS_G_U";
+													value="TRF_FLIGHTSUIT_814SQN";
 												};
 											};
 											class Item469
@@ -5498,7 +5498,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_PCS_HS_NG_U";
+													value="TRF_PCS_RS_NG_U";
 												};
 											};
 											class Item470
@@ -5506,7 +5506,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_PCS_HS_G_U";
+													value="TRF_PCS_RS_G_U";
 												};
 											};
 											class Item471
@@ -5514,7 +5514,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_SMOCK_NG_U";
+													value="UKAF_C2R_CBAV_RIFLEMAN";
 												};
 											};
 											class Item472
@@ -5522,7 +5522,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_SMOCK_G_U";
+													value="UKAF_C2R_CBAV_JTAC_2";
 												};
 											};
 											class Item473
@@ -5530,7 +5530,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_FLIGHTSUIT_814SQN";
+													value="UKAF_C2R_CBAV_JTAC";
 												};
 											};
 											class Item474
@@ -5538,7 +5538,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_PCS_RS_NG_U";
+													value="UKAF_C2R_CBAV_MARKSMAN";
 												};
 											};
 											class Item475
@@ -5546,7 +5546,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_PCS_RS_G_U";
+													value="UKAF_C2R_CBAV_SL_2";
 												};
 											};
 											class Item476
@@ -5554,7 +5554,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_C2R_CBAV_RIFLEMAN";
+													value="UKAF_C2R_CBAV_SL";
 												};
 											};
 											class Item477
@@ -5562,7 +5562,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_C2R_CBAV_JTAC_2";
+													value="UKAF_C2R_CBAV_RIFLEMAN_2";
 												};
 											};
 											class Item478
@@ -5570,7 +5570,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_C2R_CBAV_JTAC";
+													value="TRF_STV_Crew";
 												};
 											};
 											class Item479
@@ -5578,7 +5578,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_C2R_CBAV_MARKSMAN";
+													value="TRF_STV_Grenadier";
 												};
 											};
 											class Item480
@@ -5586,7 +5586,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_C2R_CBAV_SL_2";
+													value="TRF_STV_Gunner";
 												};
 											};
 											class Item481
@@ -5594,7 +5594,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_C2R_CBAV_SL";
+													value="TRF_STV_Medic";
 												};
 											};
 											class Item482
@@ -5602,7 +5602,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_C2R_CBAV_RIFLEMAN_2";
+													value="TRF_STV_Rifleman_2";
 												};
 											};
 											class Item483
@@ -5610,7 +5610,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_Crew";
+													value="TRF_STV_Rifleman_3";
 												};
 											};
 											class Item484
@@ -5618,7 +5618,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_Grenadier";
+													value="TRF_STV_Rifleman";
 												};
 											};
 											class Item485
@@ -5626,7 +5626,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_Gunner";
+													value="TRF_STV_IC_2";
 												};
 											};
 											class Item486
@@ -5634,7 +5634,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_Medic";
+													value="TRF_STV_IC_3";
 												};
 											};
 											class Item487
@@ -5642,7 +5642,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_Rifleman_2";
+													value="TRF_STV_IC";
 												};
 											};
 											class Item488
@@ -5650,7 +5650,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_Rifleman_3";
+													value="TRF_STV_SIGNALLER";
 												};
 											};
 											class Item489
@@ -5658,7 +5658,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_Rifleman";
+													value="TRF_STV_Sharpshooter";
 												};
 											};
 											class Item490
@@ -5666,7 +5666,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_IC_2";
+													value="TRF_STV_Pilot";
 												};
 											};
 											class Item491
@@ -5674,7 +5674,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_IC_3";
+													value="TRF_CAMELBACK";
 												};
 											};
 											class Item492
@@ -5682,7 +5682,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_IC";
+													value="TRF_CAMELBACK_LR";
 												};
 											};
 											class Item493
@@ -5690,7 +5690,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_SIGNALLER";
+													value="TRF_ZIPON";
 												};
 											};
 											class Item494
@@ -5698,7 +5698,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_Sharpshooter";
+													value="TRF_ZIPON_LR";
 												};
 											};
 											class Item495
@@ -5706,7 +5706,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_STV_Pilot";
+													value="UKAF_DELTA";
 												};
 											};
 											class Item496
@@ -5714,7 +5714,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_CAMELBACK";
+													value="UKAF_GMR";
 												};
 											};
 											class Item497
@@ -5722,7 +5722,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_CAMELBACK_LR";
+													value="UKAF_GMR_JTAC";
 												};
 											};
 											class Item498
@@ -5730,7 +5730,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_ZIPON";
+													value="TRF_TRIZIP";
 												};
 											};
 											class Item499
@@ -5738,7 +5738,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_ZIPON_LR";
+													value="TRF_TRIZIP_LR";
 												};
 											};
 											class Item500
@@ -5746,7 +5746,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_DELTA";
+													value="TRF_VIRTUS_ASSAULT_PACK";
 												};
 											};
 											class Item501
@@ -5754,7 +5754,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_GMR";
+													value="TRF_VIRTUS_ASSAULT_PACK_FAC";
 												};
 											};
 											class Item502
@@ -5762,7 +5762,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_GMR_JTAC";
+													value="TRF_VIRTUS_ASSAULT_PACK_LR";
 												};
 											};
 											class Item503
@@ -5770,7 +5770,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_TRIZIP";
+													value="UKAF_CARGO";
 												};
 											};
 											class Item504
@@ -5778,7 +5778,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_TRIZIP_LR";
+													value="UKAF_CARGO_LR";
 												};
 											};
 											class Item505
@@ -5786,7 +5786,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_VIRTUS_ASSAULT_PACK";
+													value="B_AssaultPack_mcamo";
 												};
 											};
 											class Item506
@@ -5794,7 +5794,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_VIRTUS_ASSAULT_PACK_FAC";
+													value="TOMH_Stencil_Eod";
 												};
 											};
 											class Item507
@@ -5802,7 +5802,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TRF_VIRTUS_ASSAULT_PACK_LR";
+													value="TOMH_Stencil_Medical";
 												};
 											};
 											class Item508
@@ -5810,7 +5810,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_CARGO";
+													value="TOMH_UNICAN";
 												};
 											};
 											class Item509
@@ -5818,7 +5818,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="UKAF_CARGO_LR";
+													value="UK3CB_BAF_Silencer_L110";
 												};
 											};
 											class Item510
@@ -5826,7 +5826,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="B_AssaultPack_mcamo";
+													value="launch_NLAW_F";
 												};
 											};
 											class Item511
@@ -5834,39 +5834,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="TOMH_Stencil_Eod";
-												};
-											};
-											class Item512
-											{
-												class data
-												{
-													singleType="STRING";
-													value="TOMH_Stencil_Medical";
-												};
-											};
-											class Item513
-											{
-												class data
-												{
-													singleType="STRING";
-													value="TOMH_UNICAN";
-												};
-											};
-											class Item514
-											{
-												class data
-												{
-													singleType="STRING";
-													value="UK3CB_BAF_Silencer_L110";
-												};
-											};
-											class Item515
-											{
-												class data
-												{
-													singleType="STRING";
-													value="launch_NLAW_F";
+													value="UKAF_DELTA_LR";
 												};
 											};
 										};

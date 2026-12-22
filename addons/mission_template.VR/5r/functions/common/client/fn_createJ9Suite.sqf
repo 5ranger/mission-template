@@ -3,11 +3,19 @@ params ["_spectWhitelist"];
 diag_log format ["Loaded spectator whitelist: %1", _spectWhitelist];
 private _uid = getPlayerUID player;
 if !(_uid in _spectWhitelist) exitWith {};
-// Display Combatibility warning if ACEView is loaded
-if (isClass (configFile >> "CfgPatches" >> "ACEView")) then {
-    diag_log "[J9Suite]: ACEView detected. Uncon buttons may not be properly displayed.";
-    systemChat "[J9Suite]: ACEView detected. Uncon buttons may not be properly displayed.";
-};
+
+[{
+    // Display Medical Menu Message Enabled warning
+    if (ace_medical_gui_medicalHintEnabled == 1) then {
+        systemChat "[J9Suite]: ACE Medical Interface > Medical Menu Message is Enabled. Treatment hints will be visible in cameras.";
+    };
+
+    // Display Combatibility warning if ACEView is loaded
+    if (isClass (configFile >> "CfgPatches" >> "ACEView")) then {
+        systemChat "[J9Suite]: ACEView detected. Uncon buttons may not be properly displayed.";
+    };
+}, [], 5] call CBA_fnc_waitAndExecute;
+
 // Should only run once, but soft-set just in case
 if (isNil "x5r_tags_camMode") then { x5r_tags_camMode = ""; }; // "" | "spectator" | "gcam"
 if (isNil "x5r_tags_unconActive") then { x5r_tags_unconActive = false; };
@@ -17,10 +25,27 @@ if (isNil "x5r_tags_featureCamRegistered") then {
     x5r_tags_featureCamRegistered = true;
     ["x5r_camera", {x5r_tags_camMode != ""}] call CBA_fnc_registerFeatureCamera;
 };
+
+// ---- ACM treatment message suppression function ----
+x5r_fnc_acmTreatmentText = {
+    params ["_show"];
+
+    private _display = uiNamespace getVariable ["ACM_TreatmentText", displayNull];
+
+    if (isNull _display) then {
+        if (_show) exitWith {};   // nothing to show, ACM will make it when needed
+        "ACM_TreatmentText" cutRsc ["RscTreatmentText", "PLAIN", 0, false];
+        _display = uiNamespace getVariable ["ACM_TreatmentText", displayNull];
+    };
+
+    (allControls _display) param [0, controlNull] ctrlShow _show;
+};
+
 // ---- Open/close functions with watchers for exit cases ----
 x5r_fnc_openSpectator = {
     if (x5r_tags_camMode != "") exitWith {};
     x5r_tags_camMode = "spectator";
+    [false] call x5r_fnc_acmTreatmentText;
     if (player getVariable ["ACE_isUnconscious", false]) then {
         [false] call ace_common_fnc_disableUserInput;
     };
@@ -37,6 +62,7 @@ x5r_fnc_openSpectator = {
 x5r_fnc_closeSpectator = {
     x5r_tags_camMode = ""; // watcher's waitUntil sees this and skips its own Terminate
     ["Terminate"] call BIS_fnc_EGSpectator;
+    [true] call x5r_fnc_acmTreatmentText;
     if (player getVariable ["ACE_isUnconscious", false]) then {
         [true] call ace_common_fnc_disableUserInput;
     };
@@ -45,6 +71,7 @@ x5r_fnc_closeSpectator = {
 x5r_fnc_openGcam = {
     if (x5r_tags_camMode != "") exitWith {};
     x5r_tags_camMode = "gcam";
+    [false] call x5r_fnc_acmTreatmentText;
     if (player getVariable ["ACE_isUnconscious", false]) then {
         [false] call ace_common_fnc_disableUserInput;
     };
@@ -55,6 +82,7 @@ x5r_fnc_openGcam = {
         params ["_handle"];
         waitUntil {sleep 0.5; scriptDone _handle};
         x5r_tags_camMode = "";
+        [true] call x5r_fnc_acmTreatmentText; 
         showChat true;
         if (player getVariable ["ACE_isUnconscious", false]) then {
             [true] call ace_common_fnc_disableUserInput;
@@ -144,4 +172,5 @@ with uiNamespace do {
     _ctrl2 ctrlCommit 0;
 };
 
-diag_log format ["Spectate buttons created for %1", player];
+systemChat "[J9Suite]: Loaded";
+diag_log "[J9Suite]: Loaded";

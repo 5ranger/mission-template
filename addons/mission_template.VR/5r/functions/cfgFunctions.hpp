@@ -1,3 +1,11 @@
+class x5r_3den 
+{
+	class editor
+	{
+		file = "5r\functions\3den";
+		class checkMods {};
+	};
+};
 class x5r_config
 {
 	class config 

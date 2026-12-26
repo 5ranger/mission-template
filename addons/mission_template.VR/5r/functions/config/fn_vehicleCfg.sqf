@@ -1,3 +1,8 @@
+////////////////////////////////////////////////////
+// ALL SCRIPTS WILL RUN ON SERVER
+// player variable can be extracted from the spawned vehicle using 
+// _this getVariable "sss_requester"
+////////////////////////////////////////////////////
 x5r_config_airArray =  
 ["#Air",[
   ["#Rotary",[ 
@@ -18,12 +23,14 @@ x5r_config_airArray =
           ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
           _this remoteExec ["DAPS_fnc_Nemesis",2];
           [_this, 4] call ace_cargo_fnc_setSpace;
+          // Create gunners
+          private _spawner = _this getVariable "sss_requester";
           {
-            private _crew = (group player) createUnit ["B_helicrew_F", position _this, [], 0, "NONE"];
+            private _crew = (group _spawner) createUnit ["B_helicrew_F", position _this, [], 0, "NONE"];
             _crew setUnitLoadout (x5r_config_loadoutMap get "loadoutHeliCrew");
             _crew setSkill 1; 
             _crew moveInTurret [_this, _x];
-            _crew setVariable ["sss_requester", player, true];
+            _crew setVariable ["sss_requester", _spawner, true];
           } forEach [[5],[6]];
         },[],1], 
         ["TF373_RAF_HC5_EasyActions",["[TF343] Chinook HC5 EasyActions w/ gunners","","Seats:2+2+35, ACE-C:4"],{
@@ -31,12 +38,14 @@ x5r_config_airArray =
           ["fillJAC",_this,true] call x5r_logistics_fnc_initCargo; 
           _this remoteExec ["DAPS_fnc_Nemesis",2];
           [_this, 4] call ace_cargo_fnc_setSpace;
+          // Create gunners
+          private _spawner = _this getVariable "sss_requester";
           {
-            private _crew = (group player) createUnit ["B_helicrew_F", position _this, [], 0, "NONE"];
+            private _crew = (group _spawner) createUnit ["B_helicrew_F", position _this, [], 0, "NONE"];
             _crew setUnitLoadout (x5r_config_loadoutMap get "loadoutHeliCrew");
             _crew setSkill 1; 
             _crew moveInTurret [_this, _x];
-            _crew setVariable ["sss_requester", player, true];
+            _crew setVariable ["sss_requester", _spawner, true];
           } forEach [[5],[6]];
         },[],1] 
       ]],
